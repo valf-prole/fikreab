@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research — Arnav Aggarwal</title>
+  <meta property="og:site_name" content="Arnav Aggarwal">
+<meta property="og:title" content="Research — Arnav Aggarwal">
+<meta property="og:type" content="website">
+<meta property="og:description" content="My TBI research at Western University of Health Sciences, my ISEF project on Parkinson's, and the papers I've published.">
+<meta name="twitter:title" content="Research — Arnav Aggarwal">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:description" content="My TBI research at Western University of Health Sciences, my ISEF project on Parkinson's, and the papers I've published.">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+  <style>
+.fluid-engine:has(#rs){display:block!important;height:auto!important;min-height:0!important}
+.fluid-engine:has(#rs)>.fe-block{height:auto!important;min-height:0!important}
+.page-section:has(#rs){min-height:0!important}
+.page-section:has(#rs) .section-background::before,.page-section:has(#rs) .section-background::after{display:none!important}
+#rs{--ink:#16181d;--muted:#5b6170;--line:#e4e2dc;--accent:#1d5fa8;--paper:#f7f5f0;font-family:Inter,system-ui,sans-serif;color:var(--ink);line-height:1.6;font-size:17px}
+#rs *{box-sizing:border-box}
+#rs button{font:inherit;color:inherit;cursor:pointer}
+#rs .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+#rs h1,#rs h2,#rs h3{font-family:Newsreader,Georgia,serif;font-weight:500;letter-spacing:-.02em;margin:0;color:var(--ink);text-transform:none}
+#rs .mono{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.04em}
+#rs p{margin:0 0 14px}
+#rs .top{padding-top:72px;padding-bottom:40px}
+#rs .top h1{font-size:clamp(44px,7vw,76px);line-height:1.02}
+#rs .top p{color:var(--muted);font-size:19px;max-width:36em;margin:20px 0 0}
+#rs section{padding:64px 0;border-top:1px solid var(--line);scroll-margin-top:90px}
+#rs h2{font-size:clamp(30px,4.2vw,42px);line-height:1.15;margin-bottom:8px}
+#rs .sub{color:var(--accent);display:block;margin-bottom:24px}
+#rs a.lk{color:inherit;text-decoration:none;border-bottom:1.5px solid var(--accent);transition:color .15s}
+#rs a.lk:hover{color:var(--accent)}
+
+#rs .stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);margin-top:44px}
+#rs .stat{padding:18px 18px 4px 0}
+#rs .stat+.stat{padding-left:18px;border-left:1px solid var(--line)}
+#rs .num{font-family:Newsreader,Georgia,serif;font-size:clamp(38px,5vw,54px);line-height:1;letter-spacing:-.02em}
+#rs .stat .mono{display:block;color:var(--muted);margin-top:10px;font-size:12px;line-height:1.5}
+
+/* labs */
+#rs .tabs{display:flex;gap:0;border-bottom:1px solid var(--line);margin-bottom:28px;overflow-x:auto}
+#rs .tab{background:none;border:0;border-bottom:2px solid transparent;padding:10px 18px 12px 0;margin-right:22px;text-align:left;color:var(--muted);flex:0 0 auto}
+#rs .tab b{display:block;font-weight:600;font-size:16px}
+#rs .tab span{font-size:13px}
+#rs .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+#rs .tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#rs .lab{display:grid;grid-template-columns:1.2fr 1fr;gap:40px}
+#rs .lab[hidden]{display:none}
+#rs .lab ul{margin:0;padding-left:20px}
+#rs .lab li{margin-bottom:10px}
+#rs .lab.swap{animation:rsIn .35s ease}
+@keyframes rsIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#rs .facts{border-top:1px solid var(--ink)}
+#rs .fact{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+#rs .fact span:first-child{color:var(--muted)}
+#rs .fact span:last-child{text-align:right}
+
+/* pubs */
+#rs .bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+#rs .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+#rs .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+#rs .pub{display:grid;grid-template-columns:300px 1fr;gap:32px;padding:28px 0;border-top:1px solid var(--line)}
+#rs .pub:first-of-type{border-top:0;padding-top:0}
+#rs .pub[hidden]{display:none}
+#rs .fig{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;cursor:zoom-in;display:block;width:100%;transition:transform .2s,box-shadow .2s}
+#rs .fig:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.08)}
+#rs .fig img{width:100%;aspect-ratio:4/3;object-fit:contain;display:block}
+#rs .pub h3{font-size:clamp(22px,2.6vw,27px);line-height:1.2;margin:6px 0 10px}
+#rs .pub h3 a{color:inherit;text-decoration:none}
+#rs .pub h3 a:hover{color:var(--accent)}
+#rs .meta{font-size:15px;color:#2c3038;margin-bottom:4px}
+#rs .meta b{font-weight:600}
+#rs .jr{font-size:15px;color:var(--muted);margin-bottom:16px}
+#rs .tagline{color:var(--accent)}
+#rs .acts{display:flex;flex-wrap:wrap;gap:8px}
+.citebox{margin-top:12px;border:1px solid var(--line,#e4e2dc);border-radius:8px;background:#fff;padding:12px 14px}
+.citebox .cfm{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.citebox .cfm button,.citebox .cpy{font:inherit;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.04em;background:#fff;border:1px solid #e4e2dc;border-radius:999px;padding:5px 12px;cursor:pointer;color:#16181d}
+.citebox .cfm button[aria-pressed="true"]{background:#16181d;border-color:#16181d;color:#fff}
+.citebox pre{white-space:pre-wrap;word-break:break-word;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.5;margin:0 0 10px;color:#16181d}
+.citebox .cpy{background:#1d5fa8;border-color:#1d5fa8;color:#fff}
+.isefp{margin:22px 0 6px}
+.isefp .mono{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#5b6170}
+.isefp ol{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:6px;align-items:stretch}
+.isefp li{display:flex;align-items:center;gap:6px}
+.isefp li+li:before{content:"→";color:#5b6170;font-size:14px}
+.isefp button{font:inherit;font-size:14px;text-align:left;background:#fff;border:1px solid #e4e2dc;border-radius:8px;padding:8px 12px;cursor:pointer;color:#16181d;line-height:1.3}
+.isefp button small{display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;color:#5b6170;letter-spacing:.04em}
+.isefp button[aria-pressed="true"]{border-color:#1d5fa8;box-shadow:0 0 0 2px #1d5fa8 inset}
+.isefp-poster{display:inline-block;margin-top:12px;font-size:14px;color:#16181d;text-decoration:none;border:1px solid #e4e2dc;border-radius:6px;padding:7px 14px;background:#fff}.isefp-poster:hover{border-color:#1d5fa8;color:#1d5fa8}
+.isefp .det{margin-top:12px;border-left:3px solid #1d5fa8;padding:6px 0 6px 14px;font-size:15px;line-height:1.55;color:#16181d;min-height:48px}
+@media (max-width:640px){.isefp li+li:before{content:"↓"}.isefp ol{flex-direction:column;align-items:stretch}.isefp li{flex-direction:column;align-items:stretch}.isefp button{width:100%}}
+
+#rs .act{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:6px;padding:7px 14px;font-size:14px;color:var(--ink);text-decoration:none}
+#rs .act:hover{border-color:var(--ink)}
+#rs .act.done{border-color:var(--accent);color:var(--accent)}
+#rs .review{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:24px;margin-top:8px}
+#rs .review h3{font-size:24px;margin-bottom:6px}
+#rs .review p{color:var(--muted);margin:0}
+#rs .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+#rs .rv.in{opacity:1;transform:none}
+
+#rs-modal{position:fixed;inset:0;z-index:99999;background:rgba(10,11,14,.88);display:none;align-items:center;justify-content:center;padding:24px}
+#rs-modal.open{display:flex}
+#rs-modal .box{width:min(1000px,100%);text-align:center}
+#rs-modal img{max-width:100%;max-height:80vh;background:#fff;border-radius:8px;padding:12px}
+#rs-modal .row{display:flex;justify-content:space-between;align-items:center;color:#fff;margin-top:12px;font-family:Inter,system-ui,sans-serif;font-size:14px;gap:12px;text-align:left}
+#rs-modal button{background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:6px;padding:6px 12px;cursor:pointer;font:inherit}
+
+@media (max-width:820px){
+ #rs .lab{grid-template-columns:1fr;gap:24px}
+ #rs .pub{grid-template-columns:1fr;gap:18px}
+ #rs .fig{max-width:420px}
+}
+@media (max-width:560px){
+ #rs{font-size:16px}
+ #rs .top{padding-top:48px;padding-bottom:28px}
+ #rs section{padding:48px 0}
+ #rs .stats{grid-template-columns:1fr}
+ #rs .stat+.stat{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+}
+@media (prefers-reduced-motion:reduce){#rs *,#rs .rv{transition:none!important;animation:none!important;opacity:1!important;transform:none!important}}
+.site-header { overflow: visible; }
+  </style>
+</head>
+<body id="collection-6ae02492eaef541ae6605674">
+  <a class="skip-link" href="#page">Skip to Content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-title" href="../">Arnav Aggarwal</a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="../">Home</a>
+      <a href="../research/" aria-current="page">Research</a>
+      <a href="../projects/">Projects</a>
+      <a href="../resume/">Résumé</a>
+      <a href="../arts/">Arts</a>
+      <a href="../contact/">Contact</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open Menu"></button>
+    </div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Main navigation" hidden>
+      <a href="../">Home</a>
+      <a href="../research/" aria-current="page">Research</a>
+      <a href="../projects/">Projects</a>
+      <a href="../resume/">Résumé</a>
+      <a href="../arts/">Arts</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </header>
+  <main id="page" tabindex="-1">
+<div id="rs">
+ <div class="wrap top">
+  <h1>Research</h1>
+  <p>Neuroscience research on <a class="lk" href="./#rs-labs" data-lab="0">traumatic brain injury</a> at Western University of Health Sciences, and a <a class="lk" href="./#rs-labs" data-lab="1">computational biology project on Parkinson’s disease</a> that made it to ISEF as a finalist.</p>
+  <div class="stats">
+   <div class="stat"><div class="num" data-to="3">3</div><span class="mono">FIRST-AUTHOR REVIEWS<br>published</span></div>
+   <div class="stat"><div class="num" data-to="3">3</div><span class="mono">MORE PAPERS<br>under peer review</span></div>
+   <div class="stat"><div class="num">ISEF</div><span class="mono">FINALIST<br>computational biology</span></div>
+  </div>
+ </div>
+
+ <section id="rs-labs">
+  <div class="wrap">
+   <h2 class="rv in">Where I do research</h2>
+   <span class="mono sub rv in">PICK A LAB</span>
+   <div class="rv in">
+    <div class="tabs" role="tablist" aria-label="Labs">
+     <button type="button" class="tab" role="tab" id="rs-t0" aria-controls="rs-l0" aria-selected="true"><b>Western University of Health Sciences</b><span>Traumatic brain injury</span></button>
+     <button type="button" class="tab" role="tab" id="rs-t1" aria-controls="rs-l1" aria-selected="false" tabindex="-1"><b>Alabama State University · ISEF</b><span>Parkinson’s disease</span></button>
+    </div>
+    <div class="lab" id="rs-l0" role="tabpanel" aria-labelledby="rs-t0"><span id="tbi"></span>
+     <ul>
+      <li>Research on traumatic brain injury with Dr. Mendoza-Mari as the only high school student on the team, focused on two signs of cell damage after injury: stress granules and apoptosis (cell death).</li>
+      <li>Showed that electromagnetic field (EMF) therapy reduced both stress granules and apoptosis in swine TBI models (in vitro and in vivo).</li>
+      <li>Ran qPCR, immunofluorescence (G3BP1, TIA-1), and Western blots.</li>
+      <li>First author on <a class="lk" href="./#rs-pubs">three published neuroscience critical reviews</a>; one more review and one original research paper are under review.</li>
+      <li>Currently writing a review on how microglia drive oxidative stress after TBI (NOX2, Nrf2/ARE, NLRP3, TLR4/NF-κB).</li>
+     </ul>
+     <div class="facts">
+      <div class="fact"><span>Field</span><span>Neuroscience</span></div>
+      <div class="fact"><span>Focus</span><span>Traumatic brain injury</span></div>
+      <div class="fact"><span>Output</span><span>3 first-author reviews · 2 more under review</span></div>
+     </div>
+    </div>
+    <div class="lab" id="rs-l1" role="tabpanel" aria-labelledby="rs-t1" hidden=""><span id="isef"></span>
+     <ul>
+      <li>Worked under Dr. Manoj Mishra in ASU’s Department of Biomedical Sciences.</li>
+      <li>Used an AI/ML systems biology approach to identify CEACAM1 as an immune-related drug target in Parkinson’s.</li>
+      <li>Flagged eriocitrin and glyburide as top drug candidates and confirmed reduced reactive oxygen species (ROS) in SH-SY5Y cells.</li>
+      <li>1st place in Computational Biology at GEARSEF and ASEF; turned it into an original research paper with <a class="lk" href="https://scholar.google.com/citations?user=7lnF96QAAAAJ&amp;hl=en" target="_blank" rel="noopener">Dr. Sudhanshu Sharma</a>, now under review.</li>
+      <li>Gave a 15-minute talk at ASU’s Research Symposium.</li>
+     </ul>
+     <div class="isefp" id="isef-pipe">
+      <span class="mono">How the project works · tap a step</span>
+      <ol>
+       <li><button type="button" data-st="0" aria-pressed="true"><small>01 · Screen</small>AI/ML analysis</button></li>
+       <li><button type="button" data-st="1" aria-pressed="false"><small>02 · Target</small>CEACAM1</button></li>
+       <li><button type="button" data-st="2" aria-pressed="false"><small>03 · Drugs</small>Top candidates</button></li>
+       <li><button type="button" data-st="3" aria-pressed="false"><small>04 · Validate</small>Cell model</button></li>
+       <li><button type="button" data-st="4" aria-pressed="false"><small>05 · Result</small>ISEF finalist</button></li>
+      </ol>
+      <p class="det" aria-live="polite">Ran a Python AI/ML pipeline (PCA and random forest) on two public Parkinson’s gene expression datasets. The model told patients apart from controls with an AUC of 0.90.</p>
+      <a class="isefp-poster" href="assets/FINAL-Arnav-Aggarwal-ISEF-Virtual-Poster.pdf" target="_blank" rel="noopener">View my ISEF poster (PDF) ↗</a>
+     </div>
+     <script>
+     (function(){var w=document.getElementById('isef-pipe');if(!w||w.dataset.ready)return;w.dataset.ready=1;
+      var D=['Ran a Python AI/ML pipeline (PCA and random forest) on two public Parkinson\u2019s gene expression datasets. The model told patients apart from controls with an AUC of 0.90.',
+       'CEACAM1 came out as the top predictive gene. It\u2019s an immune receptor tied to NF-\u03baB signaling and insulin-related stress pathways.',
+       'Virtually screened 11,000 natural compounds and 6,000 FDA-approved drugs against CEACAM1, then ran docking and 100 ns molecular dynamics simulations. Eriocitrin and glyburide came out on top.',
+       'Stressed SH-SY5Y neuronal cells with rotenone and used immunofluorescence imaging to measure ROS. Glyburide reduced it.',
+       '1st place in Computational Biology at GEARSEF and ASEF, then ISEF finalist. Also earned Best of Fair and the Yale Science & Engineering Award. The original research paper is under review.'];
+      var det=w.querySelector('.det'),bs=w.querySelectorAll('[data-st]');
+      bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});det.textContent=D[+b.dataset.st]})});
+     })();
+     </script>
+     <div class="facts">
+      <div class="fact"><span>Field</span><span>Computational biology</span></div>
+      <div class="fact"><span>Focus</span><span>Parkinson’s disease</span></div>
+      <div class="fact"><span>Status</span><span>Original research article under review</span></div>
+      <div class="fact"><span>Recognition</span><span><a class="lk" href="https://isef.net/project/cbio038-ai-ml-identifies-ceacam1-in-parkinsons-disease" target="_blank" rel="noopener">ISEF finalist</a> · Best of Fair · Yale Science &amp; Engineering Award</span></div>
+     </div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="rs-pubs"><span id="pubs"></span>
+  <div class="wrap">
+   <h2 class="rv">Publications</h2>
+   <span class="mono sub rv">CLICK A FIGURE TO ENLARGE IT</span>
+   <div class="bar rv" role="group" aria-label="Filter publications">
+    <button type="button" class="chip" data-f="all" aria-pressed="true">All</button>
+    <button type="button" class="chip" data-f="tbi" aria-pressed="false">Brain injury</button>
+    <button type="button" class="chip" data-f="methods" aria-pressed="false">Lab methods</button>
+    <button type="button" class="chip" data-f="pharm" aria-pressed="false">Pharmacology</button>
+    <button type="button" class="chip" data-f="review" aria-pressed="false">Under review</button>
+   </div>
+   <div class="list"><article class="pub rv" data-f="tbi"><button type="button" class="fig" data-i="0" aria-label="Enlarge figure"><img src="assets/Screenshot%2B2026-10-19%2Bat%2B2.25.38%E2%80%AFAM.png" alt="Figure showing four neurostimulation treatments for traumatic brain injury" loading="lazy"></button><div><span class="mono tagline">REVIEW · 2024 · FIRST AUTHOR</span><h3><a href="https://doi.org/10.26502/jbb.2642-91280169" target="_blank" rel="noopener">Cellular and Molecular Mechanisms and Innovative Neurostimulation Treatments in the Management of Traumatic Brain Injury</a></h3><div class="meta"><b>Aggarwal A</b>, et al.</div><div class="jr">J Biotechnol Biomed, vol. 7(4), 2024, pp. 453–470</div><div class="acts"><a class="act" href="https://www.fortunejournals.com/articles/cellular-and-molecular-mechanisms-and-innovative-neurostimulation-treatments-in-the-management-of-traumatic-brain-injury.html" target="_blank" rel="noopener">Full Text</a><a class="act" href="https://pubmed.ncbi.nlm.nih.gov/39742340/" target="_blank" rel="noopener">PubMed</a><button type="button" class="act" data-cite="0" aria-expanded="false">Cite</button></div><div class="citebox" id="cb0" hidden=""></div></div></article><article class="pub rv" data-f="methods"><button type="button" class="fig" data-i="1" aria-label="Enlarge figure"><img src="assets/isolation-primary-brain-cells-fig1.jpg" alt="Figure showing the main types of brain cells and their roles" loading="lazy"></button><div><span class="mono tagline">REVIEW · 2025 · FIRST AUTHOR</span><h3><a href="https://pmc.ncbi.nlm.nih.gov/articles/pmid/40761884/" target="_blank" rel="noopener">Isolation of Primary Brain Cells: Challenges and Solutions</a></h3><div class="meta"><b>Aggarwal A</b>, et al.</div><div class="jr">Arch Clin Biomed Res, vol. 9(4), 2025, pp. 286–296</div><div class="acts"><a class="act" href="https://pmc.ncbi.nlm.nih.gov/articles/pmid/40761884/" target="_blank" rel="noopener">Full Text</a><a class="act" href="https://pubmed.ncbi.nlm.nih.gov/40761884/" target="_blank" rel="noopener">PubMed</a><button type="button" class="act" data-cite="1" aria-expanded="false">Cite</button></div><div class="citebox" id="cb1" hidden=""></div></div></article><article class="pub rv" data-f="pharm"><button type="button" class="fig" data-i="2" aria-label="Enlarge figure"><img src="assets/plants-pills-brain-fig1.jpg" alt="Figure showing neurological conditions discussed in the review" loading="lazy"></button><div><span class="mono tagline">REVIEW · 2025 · FIRST AUTHOR</span><h3><a href="https://pmc.ncbi.nlm.nih.gov/articles/pmid/40927759/" target="_blank" rel="noopener">Plants, Pills, and the Brain: Exploring Phytochemicals and Neurological Medicines</a></h3><div class="meta"><b>Aggarwal A</b>, et al.</div><div class="jr">Int J Plant Anim Environ Sci, vol. 15(3), 2025, pp. 90–114</div><div class="acts"><a class="act" href="https://pmc.ncbi.nlm.nih.gov/articles/pmid/40927759/" target="_blank" rel="noopener">Full Text</a><a class="act" href="https://pubmed.ncbi.nlm.nih.gov/40927759/" target="_blank" rel="noopener">PubMed</a><button type="button" class="act" data-cite="2" aria-expanded="false">Cite</button></div><div class="citebox" id="cb2" hidden=""></div></div></article></div>
+   <div class="pub rv" data-f="review">
+    <div></div>
+    <div class="review"><span class="mono tagline">ORIGINAL ARTICLES</span><h3>3 papers under peer review</h3><p>A critical review and an original research article from my TBI work, plus an original research article from my ISEF project. Details will be added upon publication.</p></div>
+   </div>
+  </div>
+ </section>
+</div>
+  </main>
+  <footer class="sections" id="footer-sections" hidden><h2>Who Am I?</h2></footer>
+<div id="rs-modal" role="dialog" aria-modal="true" aria-label="Figure"><div class="box"><img alt=""><div class="row"><span class="t"></span><button type="button" class="x">Close ✕</button></div></div></div>
+<script>
+(function(){
+ var root=document.getElementById('rs'); if(!root||root.dataset.ready) return; root.dataset.ready=1;
+ var PUBS=[
+  {f:'tbi',co:1,tag:'REVIEW · 2024',t:'Cellular and Molecular Mechanisms and Innovative Neurostimulation Treatments in the Management of Traumatic Brain Injury',all:'Aggarwal A, Mendoza-Mari Y, Agrawal DK',j:'J Biotechnol Biomed',jr:'J Biotechnol Biomed, vol. 7(4), 2024, pp. 453–470',cite:'J Biotechnol Biomed. 2024;7(4):453–470.',link:'https://doi.org/10.26502/jbb.2642-91280169',full:'https://www.fortunejournals.com/articles/cellular-and-molecular-mechanisms-and-innovative-neurostimulation-treatments-in-the-management-of-traumatic-brain-injury.html',pm:'https://pubmed.ncbi.nlm.nih.gov/39742340/',img:'assets/Screenshot%2B2026-10-19%2Bat%2B2.25.38%E2%80%AFAM.png',alt:'Figure showing four neurostimulation treatments for traumatic brain injury'},
+  {f:'methods',tag:'REVIEW · 2025',t:'Isolation of Primary Brain Cells: Challenges and Solutions',all:'Aggarwal A, Mendoza-Mari Y, Aggarwal A, Agrawal DK',jr:'Arch Clin Biomed Res, vol. 9(4), 2025, pp. 286–296',cite:'Arch Clin Biomed Res. 2025;9(4):286–296.',link:'https://pmc.ncbi.nlm.nih.gov/articles/pmid/40761884/',full:'https://pmc.ncbi.nlm.nih.gov/articles/pmid/40761884/',pm:'https://pubmed.ncbi.nlm.nih.gov/40761884/',img:'assets/isolation-primary-brain-cells-fig1.jpg',alt:'Figure showing the main types of brain cells and their roles'},
+  {f:'pharm',tag:'REVIEW · 2025',t:'Plants, Pills, and the Brain: Exploring Phytochemicals and Neurological Medicines',all:'Aggarwal A, Rajalekshmi R, Aggarwal A, Agrawal DK',jr:'Int J Plant Anim Environ Sci, vol. 15(3), 2025, pp. 90–114',cite:'Int J Plant Anim Environ Sci. 2025;15(3):90–114.',link:'https://pmc.ncbi.nlm.nih.gov/articles/pmid/40927759/',full:'https://pmc.ncbi.nlm.nih.gov/articles/pmid/40927759/',pm:'https://pubmed.ncbi.nlm.nih.gov/40927759/',img:'assets/plants-pills-brain-fig1.jpg',alt:'Figure showing neurological conditions discussed in the review'}
+ ];
+ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+ root.querySelector('.list').innerHTML=PUBS.map(function(p,i){return '<article class="pub rv" data-f="'+p.f+'"><button type="button" class="fig" data-i="'+i+'" aria-label="Enlarge figure"><img src="'+p.img+'" alt="'+esc(p.alt)+'" loading="lazy"></button><div><span class="mono tagline">'+p.tag+' · FIRST AUTHOR'+'</span><h3><a href="'+p.link+'" target="_blank" rel="noopener">'+esc(p.t)+'</a></h3><div class="meta"><b>Aggarwal A</b>, et al.</div><div class="jr">'+esc(p.jr)+'</div><div class="acts"><a class="act" href="'+p.full+'" target="_blank" rel="noopener">Full Text</a><a class="act" href="'+p.pm+'" target="_blank" rel="noopener">PubMed</a><button type="button" class="act" data-cite="'+i+'" aria-expanded="false">Cite</button></div><div class="citebox" id="cb'+i+'" hidden></div></div></article>'}).join('');
+
+ /* modal */
+ var modal=document.getElementById('rs-modal'); document.body.appendChild(modal); var mimg=modal.querySelector('img'), last=null;
+ function openFig(i){var p=PUBS[i];last=document.activeElement;mimg.src=p.img;mimg.alt=p.alt;modal.querySelector('.t').textContent=p.t;modal.classList.add('open');modal.querySelector('.x').focus()}
+ function close(){modal.classList.remove('open');mimg.removeAttribute('src');if(last)last.focus()}
+ modal.addEventListener('click',function(e){if(e.target===modal||e.target.closest('.x'))close()});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});
+
+ /* cite formats */
+ var CX={
+  tbi:{y:'2024',j:'Journal of Biotechnology and Biomedicine',v:'7',n:'4',pg:'453–470',doi:'10.26502/jbb.2642-91280169',au:[['Aggarwal','Arnav'],['Mendoza-Mari','Yssel'],['Agrawal','Devendra K.']]},
+  methods:{y:'2025',j:'Archives of Clinical and Biomedical Research',v:'9',n:'4',pg:'286–296',doi:'10.26502/acbr.50170464',au:[['Aggarwal','Arnav'],['Mendoza-Mari','Yssel'],['Aggarwal','Anshu'],['Agrawal','Devendra K.']]},
+  pharm:{y:'2025',j:'International Journal of Plant, Animal and Environmental Sciences',v:'15',n:'3',pg:'90–114',doi:'10.26502/ijpaes.4490180',au:[['Aggarwal','Arnav'],['Rajalekshmi','Resmi'],['Aggarwal','Anshu'],['Agrawal','Devendra K.']]}
+ };
+ function ini(f){return f.split(/[\s]+/).map(function(w){return w.charAt(0)+'.'}).join(' ')}
+ function fmtCite(p,k){var c=CX[p.f];if(!c)return p.all+'. '+p.t+'. '+p.cite;var a=c.au;
+  if(k==='apa'){var n=a.map(function(x){return x[0]+', '+ini(x[1])});var s=n.length>1?n.slice(0,-1).join(', ')+', &amp; '+n[n.length-1]:n[0];s=s.replace('&amp;','&');return s+' ('+c.y+'). '+p.t+'. '+c.j+', '+c.v+'('+c.n+'), '+c.pg+'. https://doi.org/'+c.doi}
+  if(k==='mla'){return a[0][0]+', '+a[0][1]+', et al. “'+p.t+'.” '+c.j+', vol. '+c.v+', no. '+c.n+', '+c.y+', pp. '+c.pg+'. https://doi.org/'+c.doi}
+  var key=a[0][0].toLowerCase().replace(/[^a-z]/g,'')+c.y+p.f;
+  return '@article{'+key+',\n  author  = {'+a.map(function(x){return x[0]+', '+x[1]}).join(' and ')+'},\n  title   = {'+p.t+'},\n  journal = {'+c.j+'},\n  year    = {'+c.y+'},\n  volume  = {'+c.v+'},\n  number  = {'+c.n+'},\n  pages   = {'+c.pg.replace('–','--')+'},\n  doi     = {'+c.doi+'}\n}'}
+ function renderCite(box,k){var p=PUBS[+box.dataset.i];box.dataset.k=k;box.querySelectorAll('[data-ct]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.ct===k?'true':'false')});box.querySelector('pre').textContent=fmtCite(p,k)}
+ function toggleCite(i,btn){var box=document.getElementById('cb'+i);if(!box)return;var open=box.hidden;box.hidden=!open;btn.setAttribute('aria-expanded',open?'true':'false');if(open&&!box.dataset.k){box.dataset.i=i;box.innerHTML='<div class="cfm"><button type="button" data-ct="apa">APA</button><button type="button" data-ct="mla">MLA</button><button type="button" data-ct="bib">BibTeX</button></div><pre></pre><button type="button" class="cpy" data-cf="1">Copy</button>';renderCite(box,'apa')}}
+
+ /* copy citation */
+ function copy(txt,btn){function ok(){var o0=btn.dataset.o||(btn.dataset.o=btn.textContent);btn.textContent='Copied ✓';btn.classList.add('done');setTimeout(function(){btn.textContent=btn.dataset.o;btn.classList.remove('done')},1800)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok,fallback)}else fallback();
+  function fallback(){var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');ok()}catch(e){prompt('Copy this citation:',txt)}document.body.removeChild(ta)}}
+
+ root.addEventListener('click',function(e){
+  var f=e.target.closest('.fig');if(f){openFig(+f.dataset.i);return}
+  var cf=e.target.closest('[data-cf]');if(cf){copy(cf.closest('.citebox').querySelector('pre').textContent,cf);return}
+  var ct=e.target.closest('[data-ct]');if(ct){renderCite(ct.closest('.citebox'),ct.dataset.ct);return}
+  var c=e.target.closest('[data-cite]');if(c){toggleCite(+c.dataset.cite,c);return}
+  var a=e.target.closest('a.lk');if(a&&a.getAttribute('href').charAt(0)==='#'){e.preventDefault();if(a.dataset.lab)selectLab(+a.dataset.lab);var t=document.getElementById(a.getAttribute('href').slice(1));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}
+ });
+
+ /* filter */
+ root.querySelectorAll('.chip').forEach(function(ch){ch.addEventListener('click',function(){var f=ch.dataset.f;root.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===ch)});root.querySelectorAll('.pub').forEach(function(p){p.hidden=!(f==='all'||p.dataset.f===f);if(!p.hidden)p.classList.add('in')})})});
+
+ /* lab tabs */
+ var tabs=root.querySelectorAll('.tab'),labs=root.querySelectorAll('.lab');
+ function selectLab(i,focus){tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1});labs.forEach(function(l,j){l.hidden=j!==i;if(j===i){l.classList.remove('swap');void l.offsetWidth;l.classList.add('swap')}});if(focus)tabs[i].focus()}
+ tabs.forEach(function(t,i){t.addEventListener('click',function(){selectLab(i)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();selectLab((i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length,1)}})});
+ if(/isef|asu|parkinson|tbi|wuhs/i.test(location.hash)){selectLab(/tbi|wuhs/i.test(location.hash)?0:1);setTimeout(function(){document.getElementById('rs-labs').scrollIntoView({block:'start'})},350)}
+ else if(/pubs|publications/i.test(location.hash)){setTimeout(function(){document.getElementById('rs-pubs').scrollIntoView({block:'start'})},350)}
+
+ /* count up + reveal */
+ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function count(el){var to=+el.dataset.to;if(reduce){el.textContent=to;return}var t0=null;function step(t){t0=t0||t;var k=Math.min((t-t0)/1100,1);el.textContent=Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)}requestAnimationFrame(step)}
+ var nums=root.querySelectorAll('.num[data-to]'),rvs=root.querySelectorAll('.rv');
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(e.target.classList.contains('num'))count(e.target);else e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});nums.forEach(function(n){io.observe(n)});rvs.forEach(function(r){io.observe(r)})}
+ else{nums.forEach(count);rvs.forEach(function(r){r.classList.add('in')})}
+})();
+
+ const researchTargets = { '#tbi': 'rs-t0', '#isef': 'rs-t1' };
+ function openResearchLink() {
+   const tab = document.getElementById(researchTargets[location.hash]);
+   if (tab) {
+     tab.click();
+     document.querySelector(location.hash).scrollIntoView();
+   }
+ }
+ addEventListener('hashchange', openResearchLink);
+ requestAnimationFrame(openResearchLink);
+</script>
+</body>
+</html>

@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arts — Arnav Aggarwal</title>
+  <meta property="og:site_name" content="Arnav Aggarwal">
+<meta property="og:title" content="Arts — Arnav Aggarwal">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Bhangra, guitar, and Garage Band, plus the dances I've choreographed for SOOS.">
+<meta name="twitter:title" content="Arts — Arnav Aggarwal">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:description" content="Bhangra, guitar, and Garage Band, plus the dances I've choreographed for SOOS.">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../script.js" defer></script>
+  <style>
+.fluid-engine:has(#ar){display:block!important;height:auto!important;min-height:0!important}
+.fluid-engine:has(#ar)>.fe-block{height:auto!important;min-height:0!important}
+.page-section:has(#ar){min-height:0!important}
+.page-section:has(#ar) .section-background::before,.page-section:has(#ar) .section-background::after{display:none!important}
+#ar{--ink:#16181d;--muted:#5b6170;--line:#e4e2dc;--accent:#1d5fa8;--paper:#f7f5f0;font-family:Inter,system-ui,sans-serif;color:var(--ink);line-height:1.6;font-size:17px}
+#ar *{box-sizing:border-box}
+#ar button{font:inherit;color:inherit;cursor:pointer}
+#ar .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+#ar h1,#ar h2,#ar h3{font-family:Newsreader,Georgia,serif;font-weight:500;letter-spacing:-.02em;margin:0;color:var(--ink);text-transform:none}
+#ar .mono{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.04em}
+#ar p{margin:0 0 14px}
+#ar .top{padding-top:72px;padding-bottom:40px}
+#ar .top h1{font-size:clamp(44px,7vw,76px);line-height:1.02}
+#ar .top p{color:var(--muted);font-size:19px;max-width:36em;margin:20px 0 0}
+#ar section{padding:64px 0;border-top:1px solid var(--line)}
+#ar h2{font-size:clamp(30px,4.2vw,42px);line-height:1.15;margin-bottom:8px}
+#ar .sub{color:var(--accent);display:block;margin-bottom:24px}
+
+/* stats */
+#ar .stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);margin-top:44px}
+#ar .stat{padding:18px 18px 4px 0}
+#ar .stat+.stat{padding-left:18px;border-left:1px solid var(--line)}
+#ar .num{font-family:Newsreader,Georgia,serif;font-size:clamp(38px,5vw,54px);line-height:1;letter-spacing:-.02em}
+#ar .stat .mono{display:block;color:var(--muted);margin-top:10px;font-size:12px;line-height:1.5}
+
+/* timeline */
+#ar .tl{position:relative;margin-top:8px}
+#ar .track{display:flex;gap:0;overflow-x:auto;scrollbar-width:none;position:relative;padding:4px 0 2px}
+#ar .track::-webkit-scrollbar{display:none}
+
+#ar .stop{flex:0 0 auto;align-self:flex-start;min-width:120px;background:none;border:0;padding:0 14px 10px 0;text-align:left;position:relative}
+#ar .stop:before{content:"";position:absolute;left:0;right:0;top:31px;height:2px;background:var(--line)}
+#ar .stop:last-child:before{right:auto;width:14px}
+#ar .stop .when{display:block;color:var(--muted);height:22px}
+#ar .stop .dot{display:block;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--ink);margin:2px 0 12px;position:relative;z-index:1;transition:transform .2s,background .2s}
+#ar .stop .what{display:block;font-size:14px;line-height:1.35;max-width:130px;color:var(--muted)}
+#ar .stop:hover .dot{transform:scale(1.25)}
+#ar .stop[aria-selected="true"] .dot{background:var(--accent);border-color:var(--accent);transform:scale(1.35)}
+#ar .stop[aria-selected="true"] .what{color:var(--ink);font-weight:500}
+#ar .stop:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+#ar .tl-nav{display:flex;gap:8px;margin-top:14px}
+#ar .tl-nav button{background:#fff;border:1px solid var(--line);border-radius:6px;padding:6px 12px}
+#ar .tl-nav button:hover{border-color:var(--ink)}
+#ar .panel{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;margin-top:22px;padding-top:26px;border-top:1px solid var(--line);min-height:250px}
+#ar .panel h3{font-size:30px;line-height:1.15;margin-bottom:10px}
+#ar .panel .tag{color:var(--accent);display:block;margin-bottom:10px}
+#ar .panel .go{background:none;border:0;padding:0;border-bottom:1px solid var(--ink);font-size:15px;margin-top:6px}
+#ar .panel .media{border-radius:10px;overflow:hidden;background:#111;aspect-ratio:16/10;position:relative}
+#ar .panel .media img{width:100%;height:100%;object-fit:cover;display:block}
+#ar .panel .media.big,#ar .media.big{background:var(--paper);border:1px solid var(--line);border-radius:10px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;gap:12px;padding:24px;width:100%;text-align:left;color:var(--ink);aspect-ratio:16/10}
+#ar .media.big em{font-style:normal;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.04em;color:var(--accent)}
+#ar button.media.big:hover em{text-decoration:underline}
+#ar .media.big span{font-family:Newsreader,Georgia,serif;font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.02em}
+#ar .panel.swap{animation:arIn .35s ease}
+@keyframes arIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* media wall */
+#ar .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:26px}
+#ar .chips{display:flex;flex-wrap:wrap;gap:8px}
+#ar .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px}
+#ar .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+#ar .spot{display:flex;align-items:center;gap:10px;background:none;border:0;padding:0;font-size:14px}
+#ar .sw{width:38px;height:22px;border-radius:999px;background:var(--line);position:relative;transition:background .2s}
+#ar .sw:after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+#ar .spot[aria-pressed="true"] .sw{background:var(--accent)}
+#ar .spot[aria-pressed="true"] .sw:after{transform:translateX(16px)}
+#ar .wall{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+#ar .card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:transform .2s,box-shadow .2s,opacity .25s}
+#ar .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.08)}
+#ar .card[hidden]{display:none}
+#ar .card .thumb{position:relative;aspect-ratio:16/9;background:#111;display:block;width:100%;border:0;padding:0}
+#ar .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+#ar .card:hover .thumb img{transform:scale(1.04)}
+#ar .play{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center}
+#ar .play:after{content:"";border-left:16px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+#ar .me{position:absolute;left:10px;bottom:10px;background:#fff;color:var(--ink);border-radius:999px;padding:4px 10px 4px 8px;font-size:12px;display:flex;align-items:center;gap:6px;opacity:0;transform:translateY(6px);transition:.25s;pointer-events:none}
+#ar .me i{width:11px;height:11px;border-radius:50%;display:block;border:1px solid rgba(0,0,0,.15)}
+#ar.spotting .me{opacity:1;transform:none}
+#ar .card .cap{padding:14px 16px 16px}
+#ar .card .cap b{display:block;font-weight:600;font-size:16px}
+#ar .card .cap .mono{color:var(--muted);font-size:12px}
+
+/* story sections */
+#ar .story{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+#ar .story .photos{display:grid;gap:16px}
+#ar figure{margin:0}
+#ar figure img{width:100%;border-radius:10px;display:block;cursor:zoom-in}
+#ar figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+#ar details{border-top:1px solid var(--line);padding:12px 0}
+#ar details:last-of-type{border-bottom:1px solid var(--line)}
+#ar summary{cursor:pointer;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:12px}
+#ar summary::-webkit-details-marker{display:none}
+#ar summary:after{content:"+";font-family:'IBM Plex Mono',monospace;color:var(--accent);transition:transform .2s}
+#ar details[open] summary:after{transform:rotate(45deg)}
+#ar details p{margin:10px 0 0;color:#2c3038}
+#ar a.lk{color:inherit;text-decoration:none;border-bottom:1.5px solid var(--accent);transition:color .15s}
+#ar a.lk:hover{color:var(--accent)}
+#ar a.lk[data-v]:after{content:" ▶";font-size:.65em;color:var(--accent);vertical-align:.15em}
+#ar a.lk[data-img]:after{content:" ↗";font-size:.8em;color:var(--accent)}
+#ar section{scroll-margin-top:90px}
+
+/* reveal */
+#ar .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+#ar .rv.in{opacity:1;transform:none}
+
+/* modal */
+#ar-modal{position:fixed;inset:0;z-index:99999;background:rgba(10,11,14,.88);display:none;align-items:center;justify-content:center;padding:24px}
+#ar-modal.open{display:flex}
+#ar-modal .box{width:min(1000px,100%)}
+#ar-modal .frame{aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden}
+#ar-modal iframe,#ar-modal img.full{width:100%;height:100%;border:0;display:block;object-fit:contain}
+#ar-modal .row{display:flex;justify-content:space-between;align-items:center;color:#fff;margin-top:12px;font-family:Inter,system-ui,sans-serif;font-size:14px;gap:12px}
+#ar-modal a{color:#fff}
+#ar-modal button{background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:6px;padding:6px 12px;cursor:pointer;font:inherit}
+#ar-modal.img .frame{aspect-ratio:auto;max-height:80vh;background:none}
+#ar-modal.img img.full{max-height:80vh;height:auto}
+
+@media (max-width:820px){
+ #ar .wall{grid-template-columns:1fr 1fr}
+ #ar .panel,#ar .story{grid-template-columns:1fr;gap:22px}
+ #ar .panel .media{order:-1}
+}
+@media (max-width:560px){
+ #ar{font-size:16px}
+ #ar .wall{grid-template-columns:1fr}
+ #ar .stats{grid-template-columns:1fr}
+ #ar .stat+.stat{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+ #ar .top{padding-top:48px;padding-bottom:28px}
+ #ar section{padding:48px 0}
+}
+@media (prefers-reduced-motion:reduce){#ar *,#ar .rv{transition:none!important;animation:none!important;opacity:1!important;transform:none!important}}
+.site-header { overflow: visible; }
+  </style>
+</head>
+<body id="collection-6ad21c1521388444f3eb22be">
+  <a class="skip-link" href="#page">Skip to Content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-title" href="../">Arnav Aggarwal</a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="../">Home</a>
+      <a href="../research/">Research</a>
+      <a href="../projects/">Projects</a>
+      <a href="../resume/">Résumé</a>
+      <a href="../arts/" aria-current="page">Arts</a>
+      <a href="../contact/">Contact</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open Menu"></button>
+    </div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Main navigation" hidden>
+      <a href="../">Home</a>
+      <a href="../research/">Research</a>
+      <a href="../projects/">Projects</a>
+      <a href="../resume/">Résumé</a>
+      <a href="../arts/" aria-current="page">Arts</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </header>
+  <main id="page" tabindex="-1">
+<div id="ar">
+ <div class="wrap top">
+  <h1>Arts</h1>
+  <p><a class="lk" href="./#ar-guitar">Music</a> and <a class="lk" href="./#ar-watch">dance</a> have been a big part of my life since elementary school, from <a class="lk" href="./#ar-gba">weekly Bhangra practices in Georgia</a> to closing out <a class="lk" href="./#ar-soos">school showcases</a> with <a class="lk" href="./#ar-soos" data-img="ar-p-band">Garage Band</a>.</p>
+  <div class="stats">
+   <div class="stat"><div class="num" data-to="8">8</div><span class="mono">YEARS OF BHANGRA<br>4th–11th grade</span></div>
+   <div class="stat"><div class="num" data-to="8" data-pre="~" data-suf=" hrs">~8 hrs</div><span class="mono">A WEEK FOR SUNDAY PRACTICE<br>commute to Cumming, GA included</span></div>
+   <div class="stat"><div class="num" data-to="2" data-suf="×">2×</div><span class="mono">PICKED TO CLOSE SOOS<br>with Garage Band</span></div>
+  </div>
+ </div>
+
+ <section id="ar-tl">
+  <div class="wrap">
+   <h2 class="rv in">The timeline</h2>
+   <span class="mono sub rv in">CLICK A STOP, OR USE ← → KEYS</span>
+   <div class="tl rv in">
+    <div class="track" role="tablist" aria-label="Arts timeline"><button type="button" class="stop" role="tab" id="ar-st0" aria-selected="true" tabindex="0"><span class="mono when">4TH GRADE</span><span class="dot"></span><span class="what">Joins Georgia Bhangra Academy</span></button><button type="button" class="stop" role="tab" id="ar-st1" aria-selected="false" tabindex="-1"><span class="mono when">6TH GRADE</span><span class="dot"></span><span class="what">Picks up guitar</span></button><button type="button" class="stop" role="tab" id="ar-st2" aria-selected="false" tabindex="-1"><span class="mono when">8TH GRADE</span><span class="dot"></span><span class="what">Works toward Guitar Legend</span></button><button type="button" class="stop" role="tab" id="ar-st3" aria-selected="false" tabindex="-1"><span class="mono when">9TH GRADE</span><span class="dot"></span><span class="what">First SOOS</span></button><button type="button" class="stop" role="tab" id="ar-st4" aria-selected="false" tabindex="-1"><span class="mono when">NOV 2024</span><span class="dot"></span><span class="what">ATL Tamasha show</span></button><button type="button" class="stop" role="tab" id="ar-st5" aria-selected="false" tabindex="-1"><span class="mono when">SOOS 2024</span><span class="dot"></span><span class="what">Co-choreographs SOOS</span></button><button type="button" class="stop" role="tab" id="ar-st6" aria-selected="false" tabindex="-1"><span class="mono when">2025</span><span class="dot"></span><span class="what">UGA India Night</span></button><button type="button" class="stop" role="tab" id="ar-st7" aria-selected="false" tabindex="-1"><span class="mono when">MAY 2025</span><span class="dot"></span><span class="what">MCs the GBA recital</span></button><button type="button" class="stop" role="tab" id="ar-st8" aria-selected="false" tabindex="-1"><span class="mono when">SOOS 2025</span><span class="dot"></span><span class="what">Choreographs again</span></button><button type="button" class="stop" role="tab" id="ar-st9" aria-selected="false" tabindex="-1"><span class="mono when">NOW</span><span class="dot"></span><span class="what">Still dancing + Garage Band</span></button></div>
+    <div class="tl-nav"><button type="button" data-step="-1" aria-label="Previous stop">← Prev</button><button type="button" data-step="1" aria-label="Next stop">Next →</button></div>
+    <div class="panel swap" role="tabpanel" aria-live="polite" aria-labelledby="ar-st0"><div><span class="mono tag">BHANGRA · 1 / 10</span><h3>One of the first students</h3><p>Georgia Bhangra Academy was just starting, and I was one of its first students. Every Sunday meant the drive from Montgomery to practice in Cumming, GA.</p><button type="button" class="go" data-go="ar-gba">Read more ↓</button></div><div class="media big"><span>Montgomery → Cumming, GA</span></div></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="ar-watch">
+  <div class="wrap">
+   <h2 class="rv">Watch</h2>
+   <span class="mono sub rv">EVERY VIDEO PLAYS RIGHT HERE</span>
+   <div class="bar rv">
+    <div class="chips" role="group" aria-label="Filter videos">
+     <button type="button" class="chip" data-f="all" aria-pressed="true">All</button>
+     <button type="button" class="chip" data-f="bhangra" aria-pressed="false">Bhangra</button>
+     <button type="button" class="chip" data-f="guitar" aria-pressed="false">Guitar</button>
+     <button type="button" class="chip" data-f="soos" aria-pressed="false">SOOS</button>
+    </div>
+    <button type="button" class="spot" aria-pressed="false"><span class="sw"></span><span>Show me where I am</span></button>
+   </div>
+   <div class="wall"><div class="card" data-f="bhangra"><button type="button" class="thumb" data-v="uga" aria-label="Play UGA India Night 2025"><img src="assets/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="me"><i style="background:#1a8a8a"></i>I’m in teal</span></button><div class="cap"><b>UGA India Night 2025</b><span class="mono">Georgia Bhangra Academy · exhibition</span></div></div><div class="card" data-f="bhangra"><button type="button" class="thumb" data-v="tam" aria-label="Play ATL Tamasha 2024"><img src="assets/hqdefault%281%29.jpg" alt="" loading="lazy"><span class="play"></span><span class="me"><i style="background:#c8322b"></i>I’m in red</span></button><div class="cap"><b>ATL Tamasha 2024</b><span class="mono">Georgia Bhangra Academy · exhibition</span></div></div><div class="card" data-f="guitar"><button type="button" class="thumb" data-v="gl" aria-label="Play Guitar Legend Performance"><img src="assets/hqdefault%282%29.jpg" alt="" loading="lazy"><span class="play"></span></button><div class="cap"><b>Guitar Legend Performance</b><span class="mono">Baldwin Guitar Legend · 20-minute solo</span></div></div><div class="card" data-f="soos"><button type="button" class="thumb" data-v="s25" aria-label="Play SOOS 2025"><img src="assets/hqdefault%283%29.jpg" alt="" loading="lazy"><span class="play"></span><span class="me"><i style="background:#e07b1f"></i>I’m in orange</span></button><div class="cap"><b>SOOS 2025</b><span class="mono">Cultural Indian dance · co-choreographer</span></div></div><div class="card" data-f="soos"><button type="button" class="thumb" data-v="s24" aria-label="Play SOOS 2024"><img src="assets/hqdefault%284%29.jpg" alt="" loading="lazy"><span class="play"></span><span class="me"><i style="background:#7a4a2a"></i>I’m in brown</span></button><div class="cap"><b>SOOS 2024</b><span class="mono">Cultural Indian dance · co-choreographer</span></div></div></div>
+  </div>
+ </section>
+
+ <section id="ar-gba">
+  <div class="wrap story">
+   <div class="rv">
+    <h2><a class="lk" href="https://www.gabhangra.com/" target="_blank" rel="noopener">Georgia Bhangra Academy</a></h2>
+    <span class="mono sub">DANCER, MANAGER &amp; MC · 4TH–11TH GRADE</span>
+    <p>I joined <a class="lk" href="https://www.youtube.com/watch?v=GUaXOvGWVqM" data-v="uga">Georgia’s largest Bhangra academy</a> as <a class="lk" href="./#ar-tl" data-stop="0">one of its first students in 4th grade</a> and drove from Montgomery to Cumming, GA every week for Sunday practices (about 8 hours a week with the commute).</p>
+    <details><summary>Team manager</summary><p>I coordinated with <a class="lk" href="https://www.youtube.com/watch?v=UidFaB4RyJ8" data-v="tam">Georgia Tech’s ATL Tamasha for our November 2024 show</a>.</p></details>
+    <details><summary>MC</summary><p>I MC’d the academy’s <a class="lk" href="./#ar-gba" data-img="ar-p-mc">May 2025 recital</a>.</p></details>
+    <details><summary>Performing</summary><p>Numerous performances, including two Atlanta Hawks NBA games before a full stadium, <a class="lk" href="https://www.youtube.com/watch?v=GUaXOvGWVqM" data-v="uga">UGA India Night</a> (2x) and <a class="lk" href="https://www.youtube.com/watch?v=UidFaB4RyJ8" data-v="tam">Georgia Tech’s ATL Tamasha</a> (2x).</p></details>
+   </div>
+   <div class="photos rv">
+    <figure><img id="ar-p-mc" data-zoom="" src="assets/gba-recital-2025-mc.jpg" alt="Arnav with fellow dancers backstage at the Georgia Bhangra Academy 2025 recital" loading="lazy" tabindex="0"><figcaption>Backstage with my fellow MCs at the GBA 2025 recital.</figcaption></figure>
+    <figure><img data-zoom="" src="assets/gba-uga-india-night-2025.jpg" alt="Georgia Bhangra Academy team group photo at UGA India Night 2025" loading="lazy" tabindex="0"><figcaption>The team at UGA India Night 2025.</figcaption></figure>
+   </div>
+  </div>
+ </section>
+
+ <section id="ar-guitar">
+  <div class="wrap story">
+   <div class="rv">
+    <h2>Guitar</h2>
+    <span class="mono sub">GUITAR &amp; BASS · 6TH GRADE–PRESENT</span>
+    <p>In middle school I worked toward <a class="lk" href="https://www.youtube.com/watch?v=ggitH8hq1bg" data-v="gl">Baldwin’s “Guitar Legend” status</a> (Royal Conservatory Level 8 plus a 20-minute solo), something only a small percentage of students end up finishing.</p>
+    <p>Guitar took a back seat for a while in high school, but I picked it back up with <a class="lk" href="./#ar-soos">Garage Band</a>, where I play guitar and bass.</p>
+   </div>
+   <div class="rv" data-slot="guitar"><button type="button" class="media big" data-v="gl"><span>Royal Conservatory Level 8 + a 20-minute solo</span><em>▶ PLAY THE SOLO</em></button></div>
+  </div>
+ </section>
+
+ <section id="ar-soos">
+  <div class="wrap story">
+   <div class="rv">
+    <h2>Showing Our Other Side</h2>
+    <span class="mono sub">LAMP’S ANNUAL TALENT SHOWCASE · 9TH GRADE–PRESENT</span>
+    <details open=""><summary>Garage Band</summary><p>Garage Band is a student band that plays school-wide events like SOOS and Prom, and we were chosen over 6 other bands to <a class="lk" href="./#ar-soos" data-img="ar-p-band">close the show as the final act two years in a row</a>.</p></details>
+    <details><summary>Cultural Indian dance</summary><p>As co-choreographer for 40+ dancers, I’ve helped put together <a class="lk" href="https://www.youtube.com/watch?v=5AEdinjD_Cc" data-v="s25">15+ songs</a>, built the music mixes in iMovie, and led <a class="lk" href="https://www.youtube.com/watch?v=jGAwvAA8UKQ" data-v="s24">12+ weeks of rehearsals each year</a>, teaching choreography and setting formations.</p></details>
+   </div>
+   <div class="photos rv">
+    <figure><img id="ar-p-band" data-zoom="" src="assets/soos-garage-band.jpg" alt="Garage Band performing at SOOS" loading="lazy" tabindex="0"><figcaption>Garage Band at SOOS. I’m on the orange guitar, third from the right.</figcaption></figure>
+    <figure><img data-zoom="" src="assets/soos-2025-dance.jpg" alt="Arnav performing cultural Indian dance at SOOS 2025" loading="lazy" tabindex="0"><figcaption>Cultural Indian dance at SOOS 2025.</figcaption></figure>
+   </div>
+  </div>
+ </section>
+</div>
+  </main>
+  <footer class="sections" id="footer-sections" hidden><h2>Who Am I?</h2></footer>
+<div id="ar-modal" role="dialog" aria-modal="true" aria-label="Media player"><div class="box"><div class="frame"></div><div class="row"><span class="t"></span><span><a class="yt" target="_blank" rel="noopener">Open on YouTube</a> &nbsp; <button type="button" class="x">Close ✕</button></span></div></div></div>
+<script>
+(function(){
+ var root=document.getElementById('ar'); if(!root||root.dataset.ready) return; root.dataset.ready=1;
+ var V={
+  uga:{id:'GUaXOvGWVqM',t:'UGA India Night 2025',s:'Georgia Bhangra Academy · exhibition',f:'bhangra',me:'teal',c:'#1a8a8a'},
+  tam:{id:'UidFaB4RyJ8',t:'ATL Tamasha 2024',s:'Georgia Bhangra Academy · exhibition',f:'bhangra',me:'red',c:'#c8322b'},
+  gl:{id:'ggitH8hq1bg',t:'Guitar Legend Performance',s:'Baldwin Guitar Legend · 20-minute solo',f:'guitar',me:null},
+  s25:{id:'5AEdinjD_Cc',t:'SOOS 2025',s:'Cultural Indian dance · co-choreographer',f:'soos',me:'orange',c:'#e07b1f'},
+  s24:{id:'jGAwvAA8UKQ',t:'SOOS 2024',s:'Cultural Indian dance · co-choreographer',f:'soos',me:'brown',c:'#7a4a2a'}
+ };
+ var STOPS=[
+  {when:'4TH GRADE',what:'Joins Georgia Bhangra Academy',tag:'BHANGRA',h:'One of the first students',p:'Georgia Bhangra Academy was just starting, and I was one of its first students. Every Sunday meant the drive from Montgomery to practice in Cumming, GA.',big:'Montgomery → Cumming, GA',go:'ar-gba'},
+  {when:'6TH GRADE',what:'Picks up guitar',tag:'GUITAR',h:'Starting guitar at Baldwin',p:'I started guitar in 6th grade and set my sights on Baldwin’s “Guitar Legend” status.',big:'6th grade',go:'ar-guitar'},
+  {when:'8TH GRADE',what:'Works toward Guitar Legend',tag:'GUITAR',h:'Royal Conservatory Level 8 + a 20-minute solo',p:'Only a small percentage of students end up finishing Guitar Legend. This is the 20-minute solo.',v:'gl',go:'ar-guitar'},
+  {when:'9TH GRADE',what:'First SOOS',tag:'SOOS',h:'Showing Our Other Side',p:'My first SOOS, LAMP’s annual talent showcase, where I started co-choreographing our cultural Indian dance.',big:'SOOS 2023',go:'ar-soos'},
+  {when:'NOV 2024',what:'ATL Tamasha show',tag:'BHANGRA · MANAGER',h:'Coordinating with Georgia Tech',p:'As team manager I coordinated with Georgia Tech’s ATL Tamasha for our November 2024 show.',v:'tam',go:'ar-gba'},
+  {when:'SOOS 2024',what:'Co-choreographs SOOS',tag:'SOOS',h:'SOOS 2024 · 10th grade',p:'Cultural Indian dance at SOOS 2024. I’m in brown.',v:'s24',go:'ar-soos'},
+  {when:'2025',what:'UGA India Night',tag:'BHANGRA',h:'UGA India Night 2025',p:'Exhibition performance with the academy. I’m the one in teal.',v:'uga',go:'ar-watch'},
+  {when:'MAY 2025',what:'MCs the GBA recital',tag:'BHANGRA · MC',h:'On the mic',p:'I MC’d the academy’s May 2025 recital alongside my fellow MCs.',img:'assets/gba-recital-2025-mc.jpg',go:'ar-gba'},
+  {when:'SOOS 2025',what:'Choreographs again',tag:'SOOS',h:'12+ weeks of rehearsals a year',p:'Building the mixes in iMovie, teaching choreography, setting formations. I’m in orange.',v:'s25',go:'ar-soos'},
+  {when:'NOW',what:'Still dancing + Garage Band',tag:'MUSIC',h:'Closing the show, twice',p:'I’m still dancing in our cultural Indian dance at SOOS this year, just not choreographing it. And Garage Band was picked over 6+ other bands to close SOOS as the final act two years in a row.',img:'assets/soos-garage-band.jpg',go:'ar-soos'}
+ ];
+ function thumb(k) {
+   var index = ['uga', 'tam', 'gl', 's25', 's24'].indexOf(k);
+   return 'assets/hqdefault' + (index ? '%28' + index + '%29' : '') + '.jpg';
+ }
+ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+
+ /* modal */
+ var modal=document.getElementById('ar-modal'); document.body.appendChild(modal);
+ var frame=modal.querySelector('.frame'), last=null;
+ function openVid(k){var v=V[k];last=document.activeElement;modal.className='open';frame.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.id+'?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="'+esc(v.t)+'"></iframe>';modal.querySelector('.t').textContent=v.t+(v.me?' · I’m in '+v.me:'');var a=modal.querySelector('.yt');a.style.display='';a.href='https://www.youtube.com/watch?v='+v.id;modal.querySelector('.x').focus()}
+ function openImg(src,alt){last=document.activeElement;modal.className='open img';frame.innerHTML='<img class="full" src="'+esc(src)+'" alt="'+esc(alt)+'">';modal.querySelector('.t').textContent=alt;modal.querySelector('.yt').style.display='none';modal.querySelector('.x').focus()}
+ function close(){modal.className='';frame.innerHTML='';if(last)last.focus()}
+ modal.addEventListener('click',function(e){if(e.target===modal||e.target.closest('.x'))close()});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});
+ root.querySelectorAll('img[data-zoom]').forEach(function(im){im.tabIndex=0;im.addEventListener('click',function(){openImg(im.src,im.alt)});im.addEventListener('keydown',function(e){if(e.key==='Enter')openImg(im.src,im.alt)})});
+
+ /* video cards */
+ function card(k){var v=V[k];return '<div class="card" data-f="'+v.f+'"><button type="button" class="thumb" data-v="'+k+'" aria-label="Play '+esc(v.t)+'"><img src="'+thumb(k)+'" alt="" loading="lazy"><span class="play"></span>'+(v.me?'<span class="me"><i style="background:'+v.c+'"></i>I’m in '+v.me+'</span>':'')+'</button><div class="cap"><b>'+esc(v.t)+'</b><span class="mono">'+esc(v.s)+'</span></div></div>'}
+ root.querySelector('.wall').innerHTML=['uga','tam','gl','s25','s24'].map(card).join('');
+ root.querySelector('[data-slot="guitar"]').innerHTML='<button type="button" class="media big" data-v="gl"><span>Royal Conservatory Level 8 + a 20-minute solo</span><em>▶ PLAY THE SOLO</em></button>';
+ root.addEventListener('click',function(e){var b=e.target.closest('[data-v]');if(b){e.preventDefault();openVid(b.dataset.v)}});
+ root.querySelectorAll('.chip').forEach(function(ch){ch.addEventListener('click',function(){var f=ch.dataset.f;root.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c===ch)});root.querySelectorAll('.wall .card').forEach(function(c){c.hidden=!(f==='all'||c.dataset.f===f)})})});
+ var spot=root.querySelector('.spot');spot.addEventListener('click',function(){var on=spot.getAttribute('aria-pressed')!=='true';spot.setAttribute('aria-pressed',on);root.classList.toggle('spotting',on)});
+
+ /* timeline */
+ var track=root.querySelector('.track'),panel=root.querySelector('.panel'),cur=0;
+ track.innerHTML=STOPS.map(function(s,i){return '<button type="button" class="stop" role="tab" id="ar-st'+i+'" aria-selected="false" tabindex="-1"><span class="mono when">'+s.when+'</span><span class="dot"></span><span class="what">'+esc(s.what)+'</span></button>'}).join('');
+ var stops=track.querySelectorAll('.stop');
+ function show(i,focus){cur=(i+STOPS.length)%STOPS.length;var s=STOPS[cur];stops.forEach(function(b,j){b.setAttribute('aria-selected',j===cur);b.tabIndex=j===cur?0:-1});
+  var media=s.v?'<button type="button" class="media big" data-v="'+s.v+'"><span>'+esc(V[s.v].t)+'</span><em>▶ PLAY VIDEO</em></button>':s.big?'<div class="media big"><span>'+esc(s.big)+'</span></div>':'<div class="media"><img src="'+esc(s.img)+'" alt=""></div>';
+  panel.innerHTML='<div><span class="mono tag">'+s.tag+' · '+(cur+1)+' / '+STOPS.length+'</span><h3>'+esc(s.h)+'</h3><p>'+esc(s.p)+'</p><button type="button" class="go" data-go="'+s.go+'">Read more ↓</button></div>'+media;
+  panel.setAttribute('aria-labelledby','ar-st'+cur);
+  panel.classList.remove('swap');void panel.offsetWidth;panel.classList.add('swap');
+  var b=stops[cur];track.scrollTo({left:b.offsetLeft-track.clientWidth/2+b.offsetWidth/2,behavior:'smooth'});if(focus)b.focus({preventScroll:true})}
+ stops.forEach(function(b,i){b.addEventListener('click',function(){show(i)});b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();show(cur+1,1)}if(e.key==='ArrowLeft'){e.preventDefault();show(cur-1,1)}})});
+ root.querySelectorAll('.tl-nav button').forEach(function(b){b.addEventListener('click',function(){show(cur+ +b.dataset.step)})});
+ panel.addEventListener('click',function(e){var g=e.target.closest('[data-go]');if(g){var t=document.getElementById(g.dataset.go);if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}});
+ show(0);
+ root.addEventListener('click',function(e){var a=e.target.closest('a.lk');if(!a||a.dataset.v)return;e.preventDefault();
+  if(a.dataset.img){var im=document.getElementById(a.dataset.img);if(im){openImg(im.src,im.alt);return}}
+  if(a.dataset.stop){show(+a.dataset.stop)}
+  var t=document.getElementById(a.getAttribute('href').slice(1));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})});
+
+ /* count up + reveal */
+ var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function count(el){var to=+el.dataset.to,pre=el.dataset.pre||'',suf=el.dataset.suf||'';if(reduce){el.textContent=pre+to+suf;return}var t0=null;function step(t){t0=t0||t;var k=Math.min((t-t0)/1100,1);el.textContent=pre+Math.round(to*(1-Math.pow(1-k,3)))+suf;if(k<1)requestAnimationFrame(step)}requestAnimationFrame(step)}
+ var nums=root.querySelectorAll('.num'),rvs=root.querySelectorAll('.rv');
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){if(e.target.classList.contains('num'))count(e.target);else e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});nums.forEach(function(n){io.observe(n)});rvs.forEach(function(r){io.observe(r)})}
+ else{nums.forEach(count);rvs.forEach(function(r){r.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
