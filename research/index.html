@@ -171,8 +171,8 @@
      <button type="button" class="tab" role="tab" id="rs-t0" aria-controls="rs-l0" aria-selected="true"><b>Western University of Health Sciences</b><span>Traumatic brain injury</span></button>
      <button type="button" class="tab" role="tab" id="rs-t1" aria-controls="rs-l1" aria-selected="false" tabindex="-1"><b>Alabama State University · ISEF</b><span>Parkinson’s disease</span></button>
     </div>
-    <div class="lab" id="rs-l0" role="tabpanel" aria-labelledby="rs-t0"><span id="tbi"></span>
-     <ul>
+    <div class="lab" id="rs-l0" role="tabpanel" aria-labelledby="rs-t0">
+     <ul id="tbi">
       <li>Research on traumatic brain injury with Dr. Mendoza-Mari as the only high school student on the team, focused on two signs of cell damage after injury: stress granules and apoptosis (cell death).</li>
       <li>Showed that electromagnetic field (EMF) therapy reduced both stress granules and apoptosis in swine TBI models (in vitro and in vivo).</li>
       <li>Ran qPCR, immunofluorescence (G3BP1, TIA-1), and Western blots.</li>
@@ -185,7 +185,8 @@
       <div class="fact"><span>Output</span><span>3 first-author reviews · 2 more under review</span></div>
      </div>
     </div>
-    <div class="lab" id="rs-l1" role="tabpanel" aria-labelledby="rs-t1" hidden=""><span id="isef"></span>
+    <div class="lab" id="rs-l1" role="tabpanel" aria-labelledby="rs-t1" hidden="">
+    <div id="isef">
      <ul>
       <li>Worked under Dr. Manoj Mishra in ASU’s Department of Biomedical Sciences.</li>
       <li>Used an AI/ML systems biology approach to identify CEACAM1 as an immune-related drug target in Parkinson’s.</li>
@@ -216,6 +217,7 @@
       bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});det.textContent=D[+b.dataset.st]})});
      })();
      </script>
+    </div>
      <div class="facts">
       <div class="fact"><span>Field</span><span>Computational biology</span></div>
       <div class="fact"><span>Focus</span><span>Parkinson’s disease</span></div>
