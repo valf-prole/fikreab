@@ -11,7 +11,7 @@ form.addEventListener("submit", async (event) => {
   const endpoint = new URL(form.action);
   endpoint.pathname = "/ajax" + endpoint.pathname;
   const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 90000);
+  const timeout = setTimeout(() => controller.abort(), 120000);
   const slowNotice = setTimeout(() => {
     status.textContent = "Still waiting for the mail service. Please keep this page open.";
   }, 10000);
@@ -24,7 +24,7 @@ form.addEventListener("submit", async (event) => {
     const response = await fetch(endpoint, {
       method: "POST",
       headers: { Accept: "application/json" },
-      body: data,
+      body: new URLSearchParams(data),
       signal: controller.signal
     });
     const result = await response.json();
@@ -36,7 +36,7 @@ form.addEventListener("submit", async (event) => {
     if (unchanged) form.reset();
     status.textContent = "Thank you! Your message was submitted.";
   } catch {
-    status.textContent = "We couldn’t confirm delivery. Your message may have gone through. Your entries are saved here if you need to retry.";
+    status.textContent = "The mail service didn’t confirm your message. Wait a few minutes before retrying to avoid sending it twice.";
   } finally {
     clearTimeout(timeout);
     clearTimeout(slowNotice);
