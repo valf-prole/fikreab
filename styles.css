@@ -4,7 +4,7 @@
   --ink: #16181d;
   --muted: #5b6170;
   --line: #e4e2dc;
-  --accent: #1d5fa8;
+  --accent: #123b70;
   --paper: #f7f5f0;
   --header-height: 61.0938px;
 }
@@ -393,19 +393,19 @@ footer.sections {
 }
 
 a.aafx-lk {
-  border-bottom: 1.5px solid #1d5fa8;
+  border-bottom: 1.5px solid #123b70;
   color: inherit !important;
   text-decoration: none !important;
   transition: color .15s;
 }
 
 a.aafx-lk:hover {
-  color: #1d5fa8 !important;
+  color: #123b70 !important;
 }
 
 a.aafx-lk::after {
   content: " ↗";
-  color: #1d5fa8;
+  color: #123b70;
   font-size: .75em;
 }
 
